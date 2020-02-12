@@ -41,9 +41,9 @@ Welcome to the EndoCV2020 evaluation wiki!
 
 [6] You are allowed to have only one sub-folder or all sub-folders. These are options available:
          
-          All options (completes all sub-challenge)
-          detection_bbox, generalization_bbox, sequence_bbox (This completes your detection only sub-challenge)
-          semantic_masks only (This completes your semantic only sub-challenge)
+          * all options (completes all sub-challenge)
+          * detection_bbox, generalization_bbox, sequence_bbox (This completes your detection only sub-challenge)
+          * semantic_masks only (This completes your semantic only sub-challenge)
 
 
 
