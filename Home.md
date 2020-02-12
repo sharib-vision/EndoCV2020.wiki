@@ -15,7 +15,7 @@ Welcome to the EndoCV2020 evaluation wiki!
 
 [1] You are not allowed to self-annotate or train your model using these images
 
-[2] You have to follow below instruction to successfully upload on the leaderboard:
+[2] You have to save your results (bounding boxes and masks) as below instruction to successfully upload on the leaderboard:
 
 	- EndoCV2020_testSubmission/detection_bbox
 	- EndoCV2020_testSubmission/generalization_bbox
@@ -25,13 +25,13 @@ Welcome to the EndoCV2020 evaluation wiki!
 `zip` EndoCV2020_testSubmission and submit it to the leaderboard, please do not put any empty folder or folder with less output files than provided
 	
 
-[3] `EndoCV2020_testSubmission/detection_bbox`: separate files for each image and all bboxes should be in the VOC format [see here](https://github.com/sharibox/EAD2019/wiki/EAD2019-Challenge:-Information-regarding-submission-of-your-results)
+[3] `EndoCV2020_testSubmission/detection_bbox`: separate `.txt` files for each image and all bounding boxes should be in the VOC format [see here](https://github.com/sharibox/EAD2019/wiki/EAD2019-Challenge:-Information-regarding-submission-of-your-results)
 	
 		<class_name> <confidence> <x1> <y1> <x2> <y2>
 		
 [4] `EndoCV2020_testSubmission/generalization_bbox` and `EndoCV2020_testSubmission/sequence_bbox` follows above [see point 3]
 
-[5] `EndoCV2020_testSubmission/semantic_masks`: please use a .tif format for each image with 5 image classes as [5, w, h]. [Related example](https://github.com/sharibox/EAD2019/blob/master/evaluation_semantic/semantic_mask_overlay.py)
+[5] `EndoCV2020_testSubmission/semantic_masks`: please use a `.tif` format for each image with 5 image classes as [5, w, h]. [Related example](https://github.com/sharibox/EAD2019/blob/master/evaluation_semantic/semantic_mask_overlay.py)
 		
 	<channel 1: Instrument> 
 	<channel 2: Specularity>
