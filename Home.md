@@ -38,3 +38,9 @@ Welcome to the EndoCV2020 evaluation wiki!
 	<channel 3: Artefact> 
 	<channel 4: Bubbles> 
 	<channel 5: Saturation>
+
+[6] You are allowed to have only one sub-folder or all sub-folders. These are options available:
+         
+          All options
+
+
