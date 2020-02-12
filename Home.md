@@ -2,27 +2,27 @@ Welcome to the EndoCV2020 evaluation wiki!
 
 **Features of Evaluation release-I:**
 
-[1] Detection - 100 images in '.jpg' format
+[1] Detection - `100` images in `.jpg` format
 
-[2] Generalization - 50 images in '.jpg' format
+[2] Generalization - `50` images in `.jpg` format
 
-[3] Detection_sequence - 50 images in '.jpg' format ( from a video clip)
+[3] Detection_sequence - 50 images in `.jpg` format ( from a video clip)
 
-[4] SemanticSegmentation - 80 images in '.jpg' format
+[4] SemanticSegmentation - 80 images in `.jpg` format
 
 
 **Rules and information:**
 
 [1] You are not allowed to self-annotate or train your model using these images
 
-[2] You have to save your results (bounding boxes and masks) as below instruction to successfully upload on the leaderboard:
+[2] You have to save your results (bounding boxes and masks) and follow the following folder structure to successfully upload on the leaderboard:
 
 	- EndoCV2020_testSubmission/detection_bbox
 	- EndoCV2020_testSubmission/generalization_bbox
 	- EndoCV2020_testSubmission/semantic_masks
 	- EndoCV2020_testSubmission/sequence_bbox
 
-`zip` EndoCV2020_testSubmission and submit it to the leaderboard, please do not put any empty folder or folder with less output files than provided
+`zip` EndoCV2020_testSubmission and submit it to the leaderboard. *Please note that you cannot put any empty folder or folder with less files than provided**. For example, for detection_bbox you need to have all 100 files (in .txt format, see 3) with corresponding filename (EAD2020_testD_0000.txt)... 
 	
 
 [3] `EndoCV2020_testSubmission/detection_bbox`: separate `.txt` files for each image and all bounding boxes should be in the VOC format [see here](https://github.com/sharibox/EAD2019/wiki/EAD2019-Challenge:-Information-regarding-submission-of-your-results)
