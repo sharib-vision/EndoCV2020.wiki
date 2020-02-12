@@ -6,9 +6,9 @@ Welcome to the EndoCV2020 evaluation wiki!
 
 [2] Generalization - `50` images in `.jpg` format
 
-[3] Detection_sequence - 50 images in `.jpg` format ( from a video clip)
+[3] Detection_sequence - `50` images in `.jpg` format ( from a video clip)
 
-[4] SemanticSegmentation - 80 images in `.jpg` format
+[4] SemanticSegmentation - `80` images in `.jpg` format
 
 
 **Rules and information:**
