@@ -54,6 +54,7 @@ Total of 24 images released.
 
 [2] You have to save your results (bounding boxes and masks) and follow the following folder structure to successfully upload on the leaderboard to EDD challenge website:
 
-	- EndoCV2020_testSubmission/detection_bbox
-       - EndoCV2020_testSubmission/semantic_masks
+- EndoCV2020_testSubmission/detection_bbox
+- EndoCV2020_testSubmission/semantic_masks
+
 [3] You are allowed to have only one sub-folder or all sub-folders in [2]. There is no generalisation data for EDD2020 challenge!!!
