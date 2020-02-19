@@ -56,4 +56,4 @@ Total of 24 images released.
 
 	- EndoCV2020_testSubmission/detection_bbox
        - EndoCV2020_testSubmission/semantic_masks
-[3] You are allowed to have only one sub-folder or all sub-folders in [2]. These are options available. There is no generalisation data for this challenge!!!
+[3] You are allowed to have only one sub-folder or all sub-folders in [2]. There is no generalisation data for EDD2020 challenge!!!
