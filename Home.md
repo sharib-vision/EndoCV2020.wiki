@@ -1,6 +1,6 @@
 Welcome to the EndoCV2020 evaluation wiki!
 
-**Features of Evaluation release-I:**
+**Features of Evaluation release-I of EAD2020:**
 
 [1] Detection - `100` images in `.jpg` format
 
@@ -46,4 +46,14 @@ Welcome to the EndoCV2020 evaluation wiki!
           * semantic_masks only (This completes your semantic only sub-challenge)
 
 
+**Features of Evaluation release-I of EDD2020:**
 
+Total of 24 images released. 
+
+[1] You are not allowed to self-annotate or train your model using these images
+
+[2] You have to save your results (bounding boxes and masks) and follow the following folder structure to successfully upload on the leaderboard to EDD challenge website:
+
+	- EndoCV2020_testSubmission/detection_bbox
+        - EndoCV2020_testSubmission/semantic_masks
+[3] You are allowed to have only one sub-folder or all sub-folders in [2]. These are options available. There is no generalisation data for this challenge!!!
