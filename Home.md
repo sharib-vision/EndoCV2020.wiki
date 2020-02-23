@@ -58,3 +58,11 @@ Total of 24 images released.
 - EndoCV2020_testSubmission/semantic_masks
 
 [3] You are allowed to have only one sub-folder or all sub-folders in [2]. There is no generalisation data for EDD2020 challenge!!!
+
+[4]`EndoCV2020_testSubmission/semantic_masks`: please use a `.tif` format for each image with 5 image classes as [5, w, h]. [Related example](https://github.com/sharibox/EDD2020/blob/master/semanticSegmentationMetricEvaluation.py)
+
+	<channel 1: BE> 
+	<channel 2: suspicious>
+	<channel 3: HGD> 
+	<channel 4: cancer>
+	<channel 5: polyp>
