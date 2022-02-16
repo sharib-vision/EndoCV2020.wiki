@@ -37,6 +37,7 @@
 
 
 Please use a `.tif` format for each image with 5 image classes as [5, w, h]. [Related example](https://github.com/sharibox/EAD2019/blob/master/evaluation_semantic/semantic_mask_overlay.py)	
+
 	<channel 1: nonmucosa> 
 	<channel 2: artefact>
 	<channel 3: saturation> 
